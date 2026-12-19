@@ -9,6 +9,7 @@ echo [BUILD] Copying core files...
 copy /Y index.html dist\
 copy /Y style.css dist\
 copy /Y app.js dist\
+copy /Y hero-curve.js dist\
 copy /Y robots.txt dist\
 copy /Y sitemap.xml dist\
 

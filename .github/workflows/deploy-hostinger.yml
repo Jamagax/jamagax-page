@@ -18,13 +18,14 @@ jobs:
         run: |
           rm -rf dist
           mkdir -p dist
-          cp index.html style.css app.js robots.txt sitemap.xml dist/
+          cp index.html style.css app.js hero-curve.js robots.txt sitemap.xml dist/
           cp -R assets jamagax_models dist/
 
       - name: Verify build
         run: |
           test -f dist/index.html
           test -f dist/app.js
+          test -f dist/hero-curve.js
           test -f dist/jamagax_models/TemploDeMorfeo.glb
           test -f dist/assets/downloads/Jamagax-CV-2026-ES.pdf
 
